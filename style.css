@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: DarkSlateGray;
+    line-height: 1.6;
+    background-color: White;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.center-text {
+    text-align: center;
+}
+
+.navbar {
+    padding: 25px 0;
+    position: sticky;
+    top: 0;
+    background-color: White;
+    box-shadow: 0 2px 10px GhostWhite;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    color: Black;
+    text-decoration: none;
+}
+
+.logo span {
+    color: RoyalBlue;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: Black;
+    margin-left: 35px;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.hero {
+    padding: 150px 0;
+    background-color: AliceBlue;
+}
+
+.hero h1 {
+    font-size: 70px;
+    line-height: 1.1;
+    margin: 20px 0;
+    color: Black;
+}
+
+.accent-text {
+    color: RoyalBlue;
+    font-weight: 600;
+}
+
+.hero-features {
+    margin-top: 50px;
+    justify-content: flex-start;
+    gap: 40px;
+}
+
+.feat span {
+    font-size: 24px;
+    color: LightGray;
+    font-weight: 700;
+}
+
+.feat h3 {
+    font-size: 18px;
+    color: Black;
+}
+
+.about {
+    padding: 100px 0;
+    background-color: White;
+}
+
+.about-img img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 8px;
+}
+
+.about-content {
+    width: 50%;
+}
+
+.tag {
+    color: Gray;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.stats h3 {
+    font-size: 40px;
+    color: RoyalBlue;
+}
+
+.services {
+    padding: 100px 0;
+    background-color: GhostWhite;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.card {
+    padding: 40px;
+    background-color: White;
+    border: 1px solid WhiteSmoke;
+    text-align: center;
+}
+
+.card .icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.pricing {
+    padding: 100px 0;
+    background-color: White;
+}
+
+.price-card {
+    padding: 50px 30px;
+    background-color: White;
+    border: 1px solid WhiteSmoke;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.price-card.featured {
+    box-shadow: 0 10px 30px GhostWhite;
+    border: 1px solid RoyalBlue;
+}
+
+.plan-name {
+    font-weight: 700;
+    color: RoyalBlue;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.price {
+    font-size: 50px;
+    font-weight: 700;
+    color: Black;
+    margin: 20px 0;
+}
+
+.price span {
+    font-size: 20px;
+    vertical-align: top;
+}
+
+.plan-desc {
+    font-size: 14px;
+    color: Gray;
+    margin-bottom: 30px;
+}
+
+.plan-features {
+    list-style: none;
+    margin-bottom: 30px;
+    text-align: left;
+    display: inline-block;
+}
+
+.plan-features li {
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+.plan-features li::before {
+    content: "✓";
+    color: RoyalBlue;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.btn {
+    background-color: RoyalBlue;
+    color: White;
+    padding: 15px 30px;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    width: 100%;
+}
+
+.btn-alt {
+    background-color: White;
+    color: Black;
+    padding: 15px 30px;
+    border: 1px solid LightGray;
+    font-weight: 700;
+    cursor: pointer;
+    width: 100%;
+}
+
+.contact {
+    padding: 100px 0;
+    background-color: GhostWhite;
+}
+
+.contact-box {
+    background-color: MidnightBlue;
+    color: White;
+    padding: 60px;
+    border-radius: 10px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    gap: 15px;
+}
+
+.contact-form input, .contact-form textarea {
+    padding: 15px;
+    background-color: White;
+    border: none;
+    font-family: inherit;
+}
+
+footer {
+    padding: 40px 0;
+    background-color: White;
+    border-top: 1px solid WhiteSmoke;
+}
+
+@media (max-width: 992px) {
+    .grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+    .flex { flex-direction: column; text-align: center; }
+    .grid { grid-template-columns: 1fr; }
+    .about-content, .contact-form { width: 100%; }
+    .nav-links { display: none; }
+    .hero h1 { font-size: 45px; }
+}
